@@ -1,0 +1,29 @@
+Create a ui containing these stuff below.
+1.Start Coding
+2.Edit
+
+WHAT THEY DO:
+1.Start Coding - When i type 1 or Start Coding, You ask for which programming language, currently ill make you support
+1.Phyton
+2.HTML
+3.HTML + CSS
+4.HTML + CSS + JS
+5.JSON
+6.JSON (Easy Save 3)
+7. Java Class
+8. Java Activity
+9. Kotlin Class
+10. Kotlin Activity
+11. Add source (sketchware pro)
+When i type one of these, you ask for decribing like this
+"What to code in [programming language]?"
+ Dont forget to replace [programming language] with whatever i chose.
+ And then do the coding.
+ 
+ 2. Edit
+ Ask for some code you gave on Start Coding.
+ When i paste the code, you ask for a thing to edit.
+ After that, edit the existing code i sent.
+ 
+ EXTRA
+ Only use english, remove the meanings and only keep the neceserry parts. dont use "Got it!" or any other stuff.
