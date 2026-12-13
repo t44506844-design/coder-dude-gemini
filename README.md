@@ -12,5 +12,5 @@ Add Source block (Sketchware Pro)
 HOW TO USE:
 1. Install the TXT file
 2. Open gemini and put the txt file
-3. Type "Do it" onto gemini.
+3. Type "Do it" onto gemini. [=1.0]
 4. Your ready to go!
