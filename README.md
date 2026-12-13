@@ -1,4 +1,4 @@
-# codey-guy-gemini
+# coder-dude-gemini
 A coding assistant for gemini (and ai mode [?])
 A assistant that can code in..
 Java Class and Activity
